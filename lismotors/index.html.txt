@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LISMotors — Народжений для свободи</title>
+
+  <!-- ПРИМЕР: ПОДКЛЮЧЕНИЕ ВНЕШНЕГО CSS (externally) -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- ВНУТРЕННИЕ СТИЛИ (internal CSS) — для демонстрации -->
+  <style>
+    /* Базовые стили страницы */
+    :root {
+      --black: #000000;
+      --white: #ffffff;
+      --orange: #ff6600;
+    }
+    html, body { margin: 0; padding: 0; background: var(--black); color: var(--white); font-family: Arial, sans-serif; }
+    header { display:flex; justify-content:space-between; align-items:center; padding:14px 32px; background:#0d0d0d; border-bottom:3px solid var(--orange); }
+    .logo h1 { margin:0; color:var(--orange); font-size:22px; }
+    nav ul { list-style:none; margin:0; padding:0; display:flex; gap:8px; }
+    nav a { color:var(--white); text-decoration:none; padding:8px 12px; border-radius:6px; transition: background .2s; }
+    nav a.active, nav a:hover { background:var(--orange); color:#000; }
+    .hero { text-align:center; padding:100px 20px; background-position:center; background-size:cover; }
+    .hero h2 { color:var(--orange); font-size:36px; margin:0 0 12px; }
+    .hero p { max-width:800px; margin:0 auto 18px; color:#ddd; }
+    .btn { display:inline-block; padding:12px 22px; border-radius:30px; text-decoration:none; background:var(--orange); color:#000; font-weight:600; }
+    footer { text-align:center; padding:18px; border-top:1px solid #222; color:#aaa; font-size:14px; }
+    /* Простая адаптивность */
+    @media (max-width:600px){
+      .hero { padding:70px 16px; }
+      .hero h2 { font-size:26px; }
+      header { padding:12px 16px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo" style="display:flex; align-items:center;">
+      <!-- INLINE STYLE: пример использования inline-стилей -->
+      <img src="images/logo.png" alt="LISMotors" width="56" height="56" style="border-radius:50%; margin-right:10px; background:#111; padding:6px;">
+      <h1 style="font-family: 'Segoe UI', Tahoma, sans-serif;">LISMotors</h1>
+    </div>
+
+    <nav>
+      <ul>
+        <li><a href="index.html" class="active">Головна</a></li>
+        <li><a href="about.html">Про нас</a></li>
+        <li><a href="products.html">Продукція</a></li>
+        <li><a href="contact.html">Контакти</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" style="background-image: url('images/hero.jpg');">
+      <h2>Народжений для свободи, створений з розумом</h2>
+      <p>LISMotors — мототехніка та аксесуари, створені з увагою до деталей, для тих, хто цінує свободу і якість.</p>
+      <a class="btn" href="products.html">Переглянути продукцію</a>
+    </section>
+
+    <!-- Небольшая секция с примерами товаров -->
+    <section style="padding:48px 20px; max-width:1100px; margin:0 auto;">
+      <h3 style="color:var(--orange); margin-bottom:12px;">Популярні моделі</h3>
+      <div style="display:flex; gap:16px; flex-wrap:wrap;">
+        <!-- Карточка товара 1 -->
+        <article style="background:#0b0b0b; padding:14px; border-radius:10px; width:300px;">
+          <img src="images/moto1.jpg" alt="Модель A" style="width:100%; border-radius:8px;">
+          <h4 style="margin:10px 0 6px;">LIS 250R</h4>
+          <p style="color:#bbb; margin:0 0 8px;">Лёгкая міська модель для щоденних поїздок.</p>
+          <a class="btn" href="products.html">Детальніше</a>
+        </article>
+
+        <!-- Карточка товара 2 -->
+        <article style="background:#0b0b0b; padding:14px; border-radius:10px; width:300px;">
+          <img src="images/moto2.jpg" alt="Аксесуар" style="width:100%; border-radius:8px;">
+          <h4 style="margin:10px 0 6px;">Шолом FOX-X</h4>
+          <p style="color:#bbb; margin:0 0 8px;">Надійний шолом з вентиляцією та стильним дизайном.</p>
+          <a class="btn" href="products.html">Детальніше</a>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 LISMotors • Всі права захищені</p>
+  </footer>
+
+</body>
+</html>

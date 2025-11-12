@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LISMotors – Народжений для свободи</title>
+  <link rel="stylesheet" href="style.css">
+ <link rel="icon" href="C:\Users\HP\Desktop\lismotors\images\logo-removebg-preview.png" type="C:\Users\HP\Desktop\lismotors\images\logo-removebg-preview.png">
+
+  <link rel="stylesheet" href="style.css"> 
+ <style>
+    :root {
+      --orange: #ff6600;
+      --light-gray: #f5f5f5;
+      --dark-gray: #1a1a1a;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Roboto", sans-serif;
+      background-color: var(--light-gray);
+      color: #333;
+    }
+
+    header {
+      background-color: var(--dark-gray);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 50px;
+      border-bottom: 3px solid var(--orange);
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+    }
+
+    .logo img {
+      width: 60px;
+      border-radius: 50%;
+      margin-right: 10px;
+      background-color: var(--orange);
+      padding: 5px;
+    }
+
+    .logo h1 {
+      color: var(--orange);
+      margin: 0;
+    }
+
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      transition: 0.3s;
+    }
+
+    nav a:hover, nav a.active {
+      background-color: var(--orange);
+      color: #000;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 100px 20px;
+      background: url('C:/Users/HP/Desktop/lismotors/images/moto1.jpg') center/cover no-repeat;
+      color: #fff;
+    }
+
+    .hero h2 {
+      color: #ff6600;
+      text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+      font-size: 2.5em;
+    }
+
+    .hero p {
+      font-size: 22px;
+      color: #ffffff;
+      font-weight: 600;
+      text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+      max-width: 700px;
+      margin: 0 auto 20px;
+    }
+
+    .btn {
+      background-color: var(--orange);
+      color: #fff;
+      padding: 12px 25px;
+      text-decoration: none;
+      border-radius: 25px;
+      transition: 0.3s;
+      display: inline-block;
+    }
+
+    .btn:hover {
+      background-color: #ff8533;
+    }
+
+    .section {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .product-card {
+      background-color: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      padding: 15px;
+      margin: 10px;
+      display: inline-block;
+      width: 280px;
+      vertical-align: top;
+      transition: transform 0.3s;
+    }
+
+    .product-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .product-card img {
+      width: 100%;
+      border-radius: 8px;
+    }
+
+    .product-card h4 {
+      margin: 10px 0 5px 0;
+      color: var(--orange);
+    }
+
+    .product-card p {
+      font-size: 16px;
+      line-height: 1.5;
+      color: #222;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: var(--dark-gray);
+      color: #ccc;
+      border-top: 2px solid var(--orange);
+    }
+  </style>
+</head>
+<body>
+  <!-- Шапка -->
+  <header>
+    <div class="logo">
+      <img src="C:\Users\HP\Desktop\lismotors\images\logo-removebg-preview.png" alt="logo">
+      <h1>LISMotors</h1>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html" class="active">Головна</a></li>
+        <li><a href="about.html">Про нас</a></li>
+        <li><a href="products.html">Продукція</a></li>
+        <li><a href="contact.html">Контакти</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Герой секція -->
+  <section class="hero">
+    <h2>Народжений для свободи, створений з розумом</h2>
+    <p>Ми створюємо мототехніку для тих, хто живе на повну!</p>
+    <a href="products.html" class="btn">Переглянути продукцію</a>
+  </section>
+
+  <!-- Популярні моделі -->
+  <section class="section">
+    <h3 style="color: var(--orange);">Популярні моделі</h3>
+
+    <div class="product-card">
+      <img src="C:\Users\HP\Desktop\lismotors\images\moto.jpg" alt="Мотоцикл 1">
+      <h4>LIS 250R</h4>
+      <p>Легка та потужна модель для міських пригод.</p>
+      <a href="products.html" class="btn">Детальніше</a>
+    </div>
+
+    <div class="product-card">
+      <img src="C:\Users\HP\Desktop\lismotors\images\helmet.jpg" alt="Шолом">
+      <h4>Шолом FOX-X</h4>
+      <p>Комфорт, безпека та стиль у кожній деталі.</p>
+      <a href="products.html" class="btn">Детальніше</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 LISMotors. Усі права захищено.</p>
+  </footer>
+</body>
+</html>

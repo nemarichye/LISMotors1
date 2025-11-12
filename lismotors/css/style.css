@@ -1,0 +1,179 @@
+/* -----------------------------------
+   LISMotors — Стилі сайту
+   Автор: Марія
+   Файл: style.css
+----------------------------------- */
+
+/* Основні кольори сайту */
+:root {
+  --orange: #ff6600;     /* головний акцент */
+  --black: #111111;      /* темний для шапки */
+  --white: #ffffff;      /* фон сторінки */
+  --gray-text: #333333;  /* основний текст */
+}
+
+/* Загальні стилі сторінки */
+body {
+  margin: 0;
+  font-family: "Roboto", Arial, sans-serif;
+  background-color: var(--white);
+  color: var(--gray-text);
+}
+
+/* Шапка сайту */
+header {
+  background-color: var(--black);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  border-bottom: 3px solid var(--orange);
+}
+
+.logo h1 {
+  color: var(--orange);
+  margin-left: 10px;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+  background-color: var(--orange);
+  color: #000;
+}
+
+/* Головний блок (Hero Section) */
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: url('https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1950&q=80')
+              center/cover no-repeat;
+  color: #222; /* темний текст, щоб видно на білому фоні */
+}
+
+.hero h2 {
+  color: var(--orange);
+  font-size: 2.5em;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 18px;
+  max-width: 700px;
+  margin: 0 auto 20px;
+}
+
+.btn {
+  background-color: var(--orange);
+  color: #fff;
+  padding: 12px 25px;
+  text-decoration: none;
+  border-radius: 25px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #ff8533;
+}
+
+/* Секція з товарами */
+.section {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.section h3 {
+  color: var(--orange);
+  margin-bottom: 20px;
+}
+
+.product-card {
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  padding: 15px;
+  margin: 10px;
+  display: inline-block;
+  width: 280px;
+  vertical-align: top;
+  text-align: left;
+}
+
+.product-card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.product-card h4 {
+  margin-top: 10px;
+  margin-bottom: 5px;
+  color: var(--black);
+}
+
+.product-card p {
+  color: #555;
+  margin-bottom: 10px;
+}
+
+/* Підвал сайту */
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: var(--black);
+  color: #ccc;
+  border-top: 2px solid var(--orange);
+  font-size: 14px;
+}
+
+/* Адаптивність для телефонів */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav ul {
+    flex-direction: column;
+    padding: 10px 0;
+  }
+
+  .hero {
+    padding: 60px 20px;
+  }
+
+  .hero h2 {
+    font-size: 2em;
+  }
+}
+.about-us h3 {
+  color: var(--orange);       /* темно-помаранчевий заголовок */
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.about-us p {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #222;                /* темний текст */
+  max-width: 800px;
+  margin: 0 auto 15px;
+  text-align: center;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.05); /* легка тінь для об’єму */
+}
+
